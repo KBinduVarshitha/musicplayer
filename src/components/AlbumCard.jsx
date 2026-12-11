@@ -28,7 +28,7 @@ function AlbumCard({ album, onAlbumClick }) {
       </div>
 
       <img
-        src={`/songs/${encodeURIComponent(
+        src={`${import.meta.env.BASE_URL}songs/${encodeURIComponent(
           album.folder
         )}/${encodeURIComponent(album.cover)}`}
         alt={album.title}

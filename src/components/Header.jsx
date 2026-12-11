@@ -5,7 +5,7 @@ function Header({ setSidebarOpen }) {
       <div className="nav">
         <img
           className="hamburger"
-          src="/img/hamburger.svg"
+          src={`${import.meta.env.BASE_URL}img/hamburger.svg`}
           alt="Menu"
           onClick={() => setSidebarOpen(true)}
         />

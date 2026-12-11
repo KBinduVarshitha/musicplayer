@@ -25,7 +25,7 @@ function Sidebar({
         >
             <div className="close">
                 <img
-                    src="/img/close.svg"
+                    src={`${import.meta.env.BASE_URL}img/close.svg`}
                     alt="Close"
                     onClick={() => setSidebarOpen(false)}
                 />
@@ -37,7 +37,10 @@ function Sidebar({
             {/* Your Library */}
             <div className="library bg-grey rounded m-1 p-1">
                 <div className="heading">
-                    <img src="/img/playlist.svg" alt="Library" />
+                    <img
+                        src={`${import.meta.env.BASE_URL}img/playlist.svg`}
+                        alt="Library"
+                    />
                     <h2>Your library</h2>
                 </div>
 
@@ -54,7 +57,7 @@ function Sidebar({
                                 <img
                                     className="invert"
                                     width="34"
-                                    src="/img/music.svg"
+                                    src={`${import.meta.env.BASE_URL}img/music.svg`}
                                     alt="Music"
                                 />
 
@@ -65,7 +68,7 @@ function Sidebar({
 
                                 <div className="playnow">
                                     {/* <span>Play Now</span> */}
-                                    <img src="/img/play.svg" alt="Play" />
+                                    <img src={`${import.meta.env.BASE_URL}img/play.svg`} alt="Play" />
                                 </div>
                             </li>
                         ))}

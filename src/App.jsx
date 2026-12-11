@@ -57,7 +57,7 @@ function App() {
   useEffect(() => {
     async function loadAlbums() {
       try {
-        const response = await fetch("/songs/albums.json");
+        const response = await fetch(`${import.meta.env.BASE_URL}songs/albums.json`);
 
         if (!response.ok) {
           throw new Error("Unable to load albums.json");
@@ -91,9 +91,10 @@ function App() {
     async function loadSongs() {
       try {
         const response = await fetch(
-          `/songs/${encodeURIComponent(selectedAlbum.folder)}/info.json`
+          `${import.meta.env.BASE_URL}songs/${encodeURIComponent(
+            selectedAlbum.folder
+          )}/info.json`
         );
-
         if (!response.ok) {
           throw new Error("Unable to load album songs");
         }
@@ -121,7 +122,7 @@ function App() {
         const catalog = await Promise.all(
           albums.map(async (album) => {
             const response = await fetch(
-              `/songs/${encodeURIComponent(album.folder)}/info.json`
+              `${import.meta.env.BASE_URL}songs/${encodeURIComponent(album.folder)}/info.json`
             );
 
             if (!response.ok) {
@@ -156,7 +157,7 @@ function App() {
 
     if (!audio || !song || !album) return;
 
-    const songPath = `/songs/${encodeURIComponent(
+    const songPath = `${import.meta.env.BASE_URL}songs/${encodeURIComponent(
       album.folder
     )}/${encodeURIComponent(song)}`;
 
@@ -338,7 +339,7 @@ function App() {
 
       // Load the selected album's info.json
       const response = await fetch(
-        `/songs/${encodeURIComponent(album.folder)}/info.json`
+        `${import.meta.env.BASE_URL}songs/${encodeURIComponent(album.folder)}/info.json`
       );
 
       if (!response.ok) {

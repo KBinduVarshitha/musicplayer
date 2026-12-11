@@ -3,7 +3,7 @@ function SidebarHeader({ setShowSearch, setSidebarOpen }) {
     <div className="home bg-grey rounded m-1 p-1">
       <div className="sidebar-header">
         <div className="logo">
-          <img src="/img/logo.png" alt="Music Player" />Music Player
+          <img src={`${import.meta.env.BASE_URL}img/logo.png`} alt="Logo" />Music Player
         </div> 
 
         <button
@@ -13,7 +13,7 @@ function SidebarHeader({ setShowSearch, setSidebarOpen }) {
             setSidebarOpen(false);
           }}
         >
-          <img src="/img/home.svg" alt="Home" />
+          <img src={`${import.meta.env.BASE_URL}img/home.svg`} alt="Home" />
           <span>Home</span>
         </button>
 
@@ -24,7 +24,7 @@ function SidebarHeader({ setShowSearch, setSidebarOpen }) {
             setSidebarOpen(false);
           }}
         >
-          <img src="/img/search.svg" alt="Search" />
+          <img src={`${import.meta.env.BASE_URL}img/search.svg`} alt="Search" />
           <span>Search</span>
         </button>
       </div>

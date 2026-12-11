@@ -15,7 +15,7 @@ function Search({
 
       <div className="search-box">
         <img
-          src="/img/search.svg"
+          src={`${import.meta.env.BASE_URL}img/search.svg`}
           alt="Search"
           className="orange-icon"
         />
@@ -73,7 +73,7 @@ function Search({
                 >
                   <div className="search-result-image">
                     <img
-                      src={`/songs/${encodeURIComponent(
+                      src={`${import.meta.env.BASE_URL}songs/${encodeURIComponent(
                         result.album.folder
                       )}/${encodeURIComponent(result.album.cover)}`}
                       alt={result.album.title}
@@ -86,7 +86,7 @@ function Search({
                   </div>
 
                   <div className="search-result-play">
-                    <img src="/img/play.svg" alt="Play song" />
+                    <img src={`${import.meta.env.BASE_URL}img/play.svg`} alt="Play song" />
                   </div>
                 </div>
               ))}

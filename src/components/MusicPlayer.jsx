@@ -36,21 +36,21 @@ function MusicPlayer({
         <div className="songbtn">
           <img
             id="prev"
-            src="/img/prev.svg"
+            src={`${import.meta.env.BASE_URL}img/prev.svg`}
             alt="Previous"
             onClick={playPrevious}
           />
 
           <img
             id="play"
-            src={isPlaying ? "/img/pause.svg" : "/img/play.svg"}
+            src={isPlaying ? `${import.meta.env.BASE_URL}img/pause.svg` : `${import.meta.env.BASE_URL}img/play.svg`}
             alt={isPlaying ? "Pause" : "Play"}
             onClick={togglePlay}
           />
 
           <img
             id="next"
-            src="/img/next.svg"
+            src={`${import.meta.env.BASE_URL}img/next.svg`}
             alt="Next"
             onClick={playNext}
           />
@@ -66,8 +66,8 @@ function MusicPlayer({
             <img
               src={
                 isMuted || volume === 0
-                  ? "/img/mute.svg"
-                  : "/img/volume.svg"
+                  ? `${import.meta.env.BASE_URL}img/mute.svg`
+                  : `${import.meta.env.BASE_URL}img/volume.svg`
               }
               alt="Volume"
               onClick={toggleMute}
